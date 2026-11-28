@@ -1,6 +1,6 @@
 {
 	"name": "@empyria/common",
-	"version": "0.3.18",
+	"version": "0.3.20",
 	"description": "Shared backend goodies for Empyria",
 	"license": "MIT",
 	"author": "Imre Fazekas <imre.fazekas@icloud.com>",
@@ -19,18 +19,18 @@
 		"test:watch": "bun test --watch"
 	},
 	"dependencies": {
-		"@empyria/classification": "0.1.14",
-		"ata-validator": "1.62.0",
+		"@empyria/classification": "0.1.16",
+		"ata-validator": "1.66.0",
 		"clerobee": "1.0.8",
 		"ms": "2.1.3"
 	},
 	"devDependencies": {
-		"oxfmt": "0.75.0",
-		"oxlint": "1.90.0"
+		"oxfmt": "0.80.0",
+		"oxlint": "1.95.0"
 	},
 	"engines": {
 		"bun": ">=1.4.2",
 		"node": ">=26"
 	},
-	"packageManager": "bun@1.4.4"
+	"packageManager": "bun@1.4.5"
 }
